@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Michael Onuoha | Portfolio</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap');
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background: #0f0f0f;
+      color: #fff;
+      line-height: 1.8;
+    }
+
+    header {
+      background: linear-gradient(to right, #1e1e1e, #111);
+      padding: 60px 20px;
+      text-align: center;
+    }
+
+    header h1 {
+      font-size: 3rem;
+      font-weight: 700;
+      color: #00ff99;
+      margin-bottom: 15px;
+      text-shadow: 0 0 10px #00ff99;
+    }
+
+    header p {
+      font-size: 1.2rem;
+      color: #ccc;
+      max-width: 700px;
+      margin: auto;
+    }
+
+    section {
+      padding: 60px 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    h2 {
+      font-size: 2rem;
+      margin-bottom: 20px;
+      color: #00ff99;
+      border-left: 5px solid #00ff99;
+      padding-left: 10px;
+    }
+
+    p {
+      margin-bottom: 20px;
+      font-size: 1.1rem;
+    }
+
+    .projects {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+    }
+
+    .projects img {
+      width: 300px;
+      border-radius: 15px;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.6);
+    }
+
+    .projects img:hover {
+      transform: scale(1.05);
+      box-shadow: 0 8px 25px rgba(0,255,153,0.5);
+    }
+
+    .skills ul {
+      list-style: none;
+    }
+
+    .skills li {
+      background: #1c1c1c;
+      color: #00ff99;
+      padding: 12px;
+      margin: 8px 0;
+      border-radius: 8px;
+      transition: background 0.3s ease;
+    }
+
+    .skills li:hover {
+      background: #00ff99;
+      color: #111;
+    }
+
+    .contact {
+      text-align: center;
+      background: #1c1c1c;
+      padding: 40px;
+      border-radius: 15px;
+      margin-top: 40px;
+    }
+
+    .contact p {
+      margin: 15px 0;
+      font-size: 1.2rem;
+    }
+
+    .contact span {
+      color: #00ff99;
+      font-weight: bold;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #111;
+      color: #666;
+      font-size: 0.9rem;
+      margin-top: 30px;
+    }
+
+    /* Smooth section animations */
+    section, header, .contact {
+      animation: fadeIn 1.2s ease forwards;
+      opacity: 0;
+    }
+
+    section:nth-child(odd) { animation-delay: 0.2s; }
+    section:nth-child(even) { animation-delay: 0.4s; }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(40px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+  </style>
+</head>
+<body>
+
+  <!-- Hero Section -->
+  <header>
+    <h1>Michael Onuoha (OML / Shykid)</h1>
+    <p>"Lived like an introvert half my life, not giving a damn about anything… until it hit me—I’ll be on my own one day. That changed everything."</p>
+  </header>
+
+  <!-- About Section -->
+  <section>
+    <h2>About Me</h2>
+    <p>Yo, it’s Michael again—the second son in my family. And you know how tradition goes… after the first, the next has to step up. For years I kept searching for something that fits me, until I found <strong>FHG / Neolife</strong>.</p>
+    <p>That’s where I learned freelancing. I picked up skills, built myself up, and now I’m a <strong>4-figure earner</strong> pushing for <strong>6 figures</strong>. Fiverr opened my eyes to the internet hustle, and honestly… as a single student, I’m really living the life now.</p>
+  </section>
+
+  <!-- Projects Section -->
+  <section class="projects">
+    <h2>My Projects</h2>
+    <img src="download (1).png" alt="Project Screenshot 1">
+    <img src="download (2).png" alt="Project Screenshot 2">
+    <img src="download.png" alt="Project Screenshot 3">
+  </section>
+
+  <!-- Skills Section -->
+  <section class="skills">
+    <h2>What I Do</h2>
+    <ul>
+      <li>Train newbies to start freelancing from scratch</li>
+      <li>Provide tools like PC, internet & power to keep them running</li>
+      <li>Freelance services + Fiverr expertise</li>
+    </ul>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="contact">
+    <h2>Hit Me Up</h2>
+    <p>💬 WhatsApp: <span>07039806289</span></p>
+    <p>📞 Call: <span>09155064671</span></p>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Michael Onuoha (OML/Shykid) | Keep Grinding 💻</p>
+  </footer>
+
+</body>
+</html>
